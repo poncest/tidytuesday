@@ -9,9 +9,12 @@ get_theme_colors <- function(palette = NULL) {
         # Warm cream base replaces flat gray — pairs with burgundy anchor
         background = "#F5F3EE",   # --cream  (was #f9f9f9)
         title      = "#2C2825",   # --ink    (was gray20)
-        subtitle   = "#7A7068",   # --stone  (was gray30)
-        text       = "#7A7068",   # --stone  (was gray30)
-        caption    = "#7A7068",   # --stone  (was gray40)
+        # Text tiers (2026-12-01, tested on TT W39): WCAG on #F5F3EE
+        label      = "#655C55",   # primary supporting text: numeric labels, key annotations (5.89:1)
+        subtitle   = "#72685F",   # secondary text (4.90:1); was #7A7068 stone (4.36:1, fails 4.5)
+        text       = "#72685F",   # secondary text
+        caption    = "#72685F",   # secondary text
+        # #7A7068 stone stays for graphical marks only (set it in the weekly palette)
         palette    = palette      # overridden weekly as before
     )
 }
