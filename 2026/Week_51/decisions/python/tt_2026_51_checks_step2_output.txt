@@ -1,0 +1,100 @@
+== Populations ==
+NATIONAL (Table 1a, all rows): base 997.0  late 1419.0  R 1.423
+Unknown rows (excluded from units): {'England': (np.float64(0.33), np.float64(1.67)), 'Wales': (np.float64(0.0), np.float64(0.33))}
+Rutland 2022-24 mean (excluded by the Phase 0 dropna, now inside Leics+Rutland): 4.0
+COMPARISON harmonized: units 73  base 996.7  late 1417.0  R 1.422
+COMPARISON excluded: units 71  base 935.7  late 1324.0  R 1.415
+
+== F0 instrument base rate (null: every unit grows at R, Poisson on window sums) ==
+units outside own 95% band: null mean 2.2, 97.5th pct 5; OBSERVED 40 of 73
+observed outside band: ['Bedfordshire', 'Berkshire', 'Bridgend', 'Cambridgeshire and Peterborough', 'Carmarthenshire', 'Ceredigion', 'Cheshire and Merseyside', 'Conwy', 'Cumbria', 'Denbighshire', 'Dorset', 'Down', 'Durham and Darlington', 'Essex', 'Gwynedd', 'Hampshire', 'Herefordshire', 'Hertfordshire', 'Isle of Anglesey', 'Isle of Wight', 'Lancashire', 'Lincolnshire', 'Lincolnshire, North and North East', 'Londonderry', 'Merthyr Tydfil', 'Neath, Port Talbot', 'Norfolk', 'Northumberland', 'Oxfordshire', 'Powys', 'Rhondda Cynon Taf', 'Shropshire', 'Staffordshire', 'Suffolk', 'Swansea', 'The Vale of Glamorgan', 'Wiltshire and Swindon', 'Wrexham', 'Yorkshire, East', 'Yorkshire, North']
+
+== F1 growth broad ==
+   variant                window     R   net   largest  largest_share  top5_pct  rose_base5_pct  n_base5  top5_wo_largest  rose_wo_largest
+harmonized primary 12-14 v 22-24 1.422 420.3 Hampshire           14.3      45.1            80.0       40             42.8             79.5
+harmonized         12-13 v 23-24 1.453 448.5 Hampshire           15.2      46.0            77.5       40             43.4             76.9
+harmonized         12-14 v 21-23 1.266 265.0 Hampshire           17.2      61.8            67.5       40             61.7             66.7
+harmonized         13-15 v 22-24 1.415 415.3 Hampshire           12.6      45.3            77.3       44             42.3             76.7
+harmonized 12-14 v 23-25 (prov.) 1.556 553.7 Hampshire           16.2      45.7            82.5       40             40.4             82.1
+  excluded primary 12-14 v 22-24 1.415 388.3 Hampshire           15.5      48.8            78.9       38             44.1             78.4
+  excluded         12-13 v 23-24 1.448 415.0 Hampshire           16.4      49.6            76.3       38             46.4             75.7
+  excluded         12-14 v 21-23 1.256 239.3 Hampshire           19.1      68.4            65.8       38             69.9             64.9
+  excluded         13-15 v 22-24 1.397 376.0 Hampshire           13.9      46.5            76.2       42             43.4             75.6
+  excluded 12-14 v 23-25 (prov.) 1.539 504.3 Hampshire           17.8      47.3            81.6       38             41.6             81.1
+
+== F2 Norfolk vs benchmark ==
+   variant                window  base  late  ratio     R  expected  own_hi95  below    z
+harmonized primary 12-14 v 22-24 116.3 113.7  0.977 1.422     165.4     126.0   True -7.0
+harmonized         12-13 v 23-24 115.0 123.0  1.070 1.453     167.1     138.5   True -4.8
+harmonized         12-14 v 21-23 116.3  96.0  0.825 1.266     147.3     107.3   True -7.3
+harmonized         13-15 v 22-24 117.3 113.7  0.969 1.415     166.0     126.0   True -7.0
+harmonized 12-14 v 23-25 (prov.) 116.3 121.3  1.043 1.556     181.0     134.0   True -7.7
+  excluded primary 12-14 v 22-24 116.3 113.7  0.977 1.415     164.6     126.0   True -6.9
+  excluded         12-13 v 23-24 115.0 123.0  1.070 1.448     166.6     138.5   True -4.8
+  excluded         12-14 v 21-23 116.3  96.0  0.825 1.256     146.1     107.3   True -7.2
+  excluded         13-15 v 22-24 117.3 113.7  0.969 1.397     163.9     126.0   True -6.8
+  excluded 12-14 v 23-25 (prov.) 116.3 121.3  1.043 1.539     179.0     134.0   True -7.5
+Norfolk series: {2012: 123, 2013: 107, 2014: 119, 2015: 126, 2016: 130, 2017: 121, 2018: 103, 2019: 88, 2020: 104, 2021: 85, 2022: 95, 2023: 108, 2024: 138, 2025: 118}
+Norfolk share of national %: {2012: 12.4, 2013: 10.8, 2014: 11.8, 2015: 12.5, 2016: 11.6, 2017: 9.6, 2018: 9.4, 2019: 6.8, 2020: 9.7, 2021: 7.9, 2022: 6.9, 2023: 8.0, 2024: 9.0, 2025: 6.6}
+
+== F3 Hampshire ==
+   variant                window  ratio     R    z  share_of_net  rank_base20  n_base20                  runner_up
+harmonized primary 12-14 v 22-24   2.70 1.422 11.0          14.3            1        16 Wiltshire and Swindon 2.31
+harmonized         12-13 v 23-24   3.06 1.453 10.8          15.2            1        13 Wiltshire and Swindon 2.25
+harmonized         12-14 v 21-23   2.29 1.266  9.4          17.2            2        16           Oxfordshire 2.30
+harmonized         13-15 v 22-24   2.22 1.415  7.7          12.6            2        16 Wiltshire and Swindon 2.31
+harmonized 12-14 v 23-25 (prov.)   3.54 1.556 16.4          16.2            1        16 Wiltshire and Swindon 2.69
+  excluded primary 12-14 v 22-24   2.70 1.415 11.1          15.5            1        15 Wiltshire and Swindon 2.31
+  excluded         12-13 v 23-24   3.06 1.448 10.9          16.4            1        12 Wiltshire and Swindon 2.25
+  excluded         12-14 v 21-23   2.29 1.256  9.5          19.1            2        15           Oxfordshire 2.30
+  excluded         13-15 v 22-24   2.22 1.397  7.9          13.9            2        15 Wiltshire and Swindon 2.31
+  excluded 12-14 v 23-25 (prov.)   3.54 1.539 16.6          17.8            1        15 Wiltshire and Swindon 2.69
+Hampshire series: {2012: 19, 2013: 47, 2014: 40, 2015: 42, 2016: 62, 2017: 70, 2018: 68, 2019: 104, 2020: 69, 2021: 67, 2022: 84, 2023: 92, 2024: 110, 2025: 173}
+
+primary window, units with base >= 20 by ratio:
+                                             base    late  ratio  excess      z
+Country Unit                                                                   
+England Hampshire                           35.33   95.33   2.70   45.10  11.02
+        Wiltshire and Swindon               31.67   73.00   2.31   27.98   7.22
+        Oxfordshire                         22.00   46.67   2.12   15.39   4.77
+        Yorkshire, North                    50.00   84.00   1.68   12.91   2.65
+        Gloucestershire + Somerset          48.00   72.67   1.51    4.42   0.93
+        Devon                               21.33   28.67   1.34   -1.66  -0.52
+        Kent                                45.00   57.67   1.28   -6.31  -1.37
+        Buckinghamshire and Milton Keynes   20.67   24.67   1.19   -4.72  -1.51
+        Lincolnshire                        59.00   69.33   1.18  -14.55  -2.75
+        Essex                               71.00   83.00   1.17  -17.94  -3.09
+        Suffolk                             65.00   74.00   1.14  -18.41  -3.32
+        Dorset                              34.33   35.00   1.02  -13.81  -3.42
+        Norfolk                            116.33  113.67   0.98  -51.73  -6.97
+        Cambridgeshire and Peterborough     26.33   24.67   0.94  -12.77  -3.62
+        Isle of Wight                       23.67   20.00   0.85  -13.65  -4.08
+        Yorkshire, East                     24.00   17.00   0.71  -17.12  -5.08
+
+== F4 Wales ==
+               window  wales_base  wales_late  wales_ratio  england_ratio  groups  share_groups_ge  group_p975  singles  singles_ge largest  ratio_wo_largest
+primary 12-14 v 22-24        27.7        79.0         2.86           1.38   10000             0.32        2.40       15           0   Powys              2.53
+        12-13 v 23-24        25.0        80.5         3.22           1.41   10000             0.01        2.51       19           0   Powys              2.82
+        12-14 v 21-23        27.7        70.3         2.54           1.23   10000             1.61        2.36       15           0   Powys              2.41
+        13-15 v 22-24        31.7        79.0         2.49           1.38   10000             1.40        2.40       13           0   Powys              2.16
+12-14 v 23-25 (prov.)        27.7        89.7         3.24           1.51   10000             0.00        2.69       15           1   Powys              2.84
+Wales authorities with base 0 in primary window: 5 of 22
+
+== F5 rank stability (fixed cohort, harmonized, Unknown excluded) ==
+cohort units: 72 | all-zero-year cells: 184
+y/y Spearman: {2013: np.float64(0.92), 2014: np.float64(0.93), 2015: np.float64(0.91), 2016: np.float64(0.91), 2017: np.float64(0.93), 2018: np.float64(0.93), 2019: np.float64(0.92), 2020: np.float64(0.89), 2021: np.float64(0.91), 2022: np.float64(0.93), 2023: np.float64(0.93), 2024: np.float64(0.92)}
+y/y Kendall tau-b: {2013: np.float64(0.8), 2014: np.float64(0.81), 2015: np.float64(0.77), 2016: np.float64(0.78), 2017: np.float64(0.81), 2018: np.float64(0.81), 2019: np.float64(0.79), 2020: np.float64(0.76), 2021: np.float64(0.79), 2022: np.float64(0.81), 2023: np.float64(0.79), 2024: np.float64(0.79)}
+mean y/y rho 0.920  | NULL fixed means: mean 0.939, 2.5-97.5% [0.930, 0.946]
+2012 v 2024 rho 0.879, tau-b 0.719
+units with mean >= 10 (n=33): mean y/y rho 0.833; null [0.852, 0.900]
+
+== F6 distinctness ==
+Hampshire share of net growth: 14.3%
+corr(log base, log ratio), base >= 5: -0.259  (n=40)
+ratio by base quartile:
+                    units  pooled_ratio  median_ratio
+base                                                
+(5.332, 9.833]      10.0          1.79          1.73
+(9.833, 14.5]       10.0          1.63          1.59
+(14.5, 27.667]      10.0          1.12          1.09
+(27.667, 116.333]   10.0          1.36          1.23

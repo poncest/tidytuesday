@@ -25,5 +25,5 @@
 | ![](Week_42/2026_42.png "week 42") | ![](Week_43/2026_43.png "week 43") | ![](Week_44/2026_44.png "week 44") | ![](Week_45/2026_45.png "week 45") |
 | [Week 46<br>Cholesterol and Mortality in US Adults](https://github.com/poncest/tidytuesday/tree/main/2026/Week_46) | [Week 47<br>Filming Locations](https://github.com/poncest/tidytuesday/tree/main/2026/Week_47) | [Week 48<br>Documented Catholic Miracles](https://github.com/poncest/tidytuesday/tree/main/2026/Week_48) | [Week 49<br>Shelter lifesaving by state in 2025](https://github.com/poncest/tidytuesday/tree/main/2026/Week_49) |
 | ![](Week_46/2026_46.png "week 46") | ![](Week_47/2026_47.png "week 47") | ![](Week_48/2026_48.png "week 48") | ![](Week_49/2026_49.png "week 49") |
-| [Week 50<br>Time magazine Person of the Year](https://github.com/poncest/tidytuesday/tree/main/2026/Week_50) |  |  |  |
-| ![](Week_50/2026_50.png "week 50") |  |  |  |
+| [Week 50<br>Time magazine Person of the Year](https://github.com/poncest/tidytuesday/tree/main/2026/Week_50) | [Week 51<br>Reported Treasure Finds](https://github.com/poncest/tidytuesday/tree/main/2026/Week_51) |  |  |
+| ![](Week_50/2026_50.png "week 50") | ![](Week_51/2026_51.png "week 51") |  |  |
