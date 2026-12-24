@@ -41,3 +41,6 @@ temp/
 
 banners/
 _scratch/
+
+# Third-party data kept out of Git: see DATA.md
+/2026/Week_48/decisions/tt_2026_48_f01_scrape.rds
