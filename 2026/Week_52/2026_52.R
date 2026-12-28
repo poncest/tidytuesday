@@ -113,10 +113,10 @@ clrs <- get_theme_colors(
     outline = "#8C847C"
   )
 )
-col_ink     <- clrs$title
-col_label   <- clrs$label
-col_second  <- clrs$caption
-col_accent  <- clrs$palette$accent
+col_ink <- clrs$title
+col_label <- clrs$label
+col_second <- clrs$caption
+col_accent <- clrs$palette$accent
 col_context <- clrs$palette$context
 col_outline <- clrs$palette$outline
 
