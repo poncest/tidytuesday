@@ -57,3 +57,4 @@ Status 2026-12-28: scorecard A-E killed or context; currency lead passed 5 of 5;
 | Gray dot outline | 2.9:1, under 3:1 | #8C847C, 3.3:1 |
 | chart-eval | FIX FIRST | re-run both on the next saved PNG |
 | Second saved PNG (2400 x 2800) | layout and phone text PASS; big numeral at x = 81 px, limit 86 | numerals moved to the text margin; 193 label reworded; script renamed 2026_52.R; final gates on the next saved PNG |
+| Final saved PNG (2400 x 2800, sha256 55e078db) | Step 7.5: eight PASS, Jo-ha-kyu WARN accepted. chart-eval SHIP. Ink extent 89 to 2287 | none |

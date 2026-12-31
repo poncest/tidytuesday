@@ -97,6 +97,10 @@ stopifnot(
   h$example$pounds == 1370, h$example$upper == 2145, h$example$fee_2015 == 2145, h$example$n == 80,
   h$example_usd == 1814, h$example_cut == 15
 )
+### |- post, takeaway 1: converted journals whose listed dollar price stayed the same or rose ----
+listed <- j |> filter(converted) |> summarise(same = sum(abs(upper / fee_2015 - 1) < .001), up = sum(upper / fee_2015 > 1.001), down = sum(upper / fee_2015 < .999))
+print(listed)
+stopifnot(listed$same == 122, listed$up == 64, listed$down == 8)
 ### |- "one recorded price for 2015" ----
 d15 <- h$fees |> filter(year == 2015, source_id %in% j$source_id)
 stopifnot(nrow(d15) == 338, all(abs(d15$lower - d15$upper) < .01))
@@ -107,7 +111,7 @@ spots <- h$dots |> mutate(x0 = if_else(record == "cut_lower", x, x - 55)) |> sum
 stopifnot(nrow(spots) == 338, all(spots$spots == 1), all(spots$rows == 2), !anyDuplicated(h$dots |> select(record, x, y)))
 
 ### |- copy ----
-hero_text <- paste(readLines(hero_file), collapse = " ")
+hero_text <- str_remove(paste(readLines(hero_file), collapse = " "), "#### 8\\. SESSION INFO.*$") # pasted session info is not ASCII
 copy_all <- str_to_lower(str_squish(str_remove_all(paste(c(h$title_text, h$subtitle_text, h$publisher_note, h$caption_note), collapse = " "), "<[^>]+>")))
 banned   <- c("springer", "elsevier", "wiley", "sage", "taylor", "biomed", "nature", "error", "mistake", "wrong", "brexit", "cheaper", "colour")
 required <- c("list prices, not what authors paid", "193 converted cuts are from a single publisher", "one recorded price for 2015", "most have two for 2016")
